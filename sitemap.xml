@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://dheiverphd.com/</loc>
+    <loc>https://dheiverphd.com/</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
@@ -11,7 +11,7 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/pt.html</loc>
+    <loc>https://dheiverphd.com/pt.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
@@ -20,7 +20,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/es.html</loc>
+    <loc>https://dheiverphd.com/es.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
@@ -29,7 +29,7 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/fine-tuning.html</loc>
+    <loc>https://dheiverphd.com/fine-tuning.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/fine-tuning.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/fine-tuning-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/fine-tuning.html"/>
@@ -37,7 +37,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/fine-tuning-pt.html</loc>
+    <loc>https://dheiverphd.com/fine-tuning-pt.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/fine-tuning.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/fine-tuning-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/fine-tuning.html"/>
@@ -45,7 +45,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/ai-review.html</loc>
+    <loc>https://dheiverphd.com/ai-review.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/ai-review.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/ai-review-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/ai-review.html"/>
@@ -53,7 +53,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/ai-review-pt.html</loc>
+    <loc>https://dheiverphd.com/ai-review-pt.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/ai-review.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/ai-review-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/ai-review.html"/>
@@ -61,7 +61,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/executive-training.html</loc>
+    <loc>https://dheiverphd.com/executive-training.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/executive-training.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/treinamento-executivo-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/executive-training.html"/>
@@ -69,22 +69,22 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/treinamento-executivo-pt.html</loc>
+    <loc>https://dheiverphd.com/treinamento-executivo-pt.html</loc><lastmod>2026-12-02</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/executive-training.html"/>
     <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/treinamento-executivo-pt.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/executive-training.html"/>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
-  <url><loc>https://dheiverphd.com/publications/</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/01-lerp-qwen/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/02-slerp-vs-lerp/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/03-task-arithmetic-extrapolation/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/04-three-model-merge/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/05-layerwise-merge-winners-curse/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/06-lerp-smollm2/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/07-checkpoint-averaging-pythia/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/08-winners-curse-merge-selection/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/09-validation-size-selection-regret/</loc><changefreq>yearly</changefreq></url>
-  <url><loc>https://dheiverphd.com/publications/10-accuracy-perplexity-frontier/</loc><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/</loc><lastmod>2026-12-02</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/01-lerp-qwen/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/02-slerp-vs-lerp/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/03-task-arithmetic-extrapolation/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/04-three-model-merge/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/05-layerwise-merge-winners-curse/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/06-lerp-smollm2/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/07-checkpoint-averaging-pythia/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/08-winners-curse-merge-selection/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/09-validation-size-selection-regret/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
+  <url><loc>https://dheiverphd.com/publications/10-accuracy-perplexity-frontier/</loc><lastmod>2026-12-02</lastmod><changefreq>yearly</changefreq></url>
 </urlset>
