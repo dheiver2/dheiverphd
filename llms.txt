@@ -8,6 +8,37 @@
 - AI Review & Assessment: independent risk assessment of AI models, architecture, processes and costs. Deliverable is a prioritized, actionable risk map. No code access required.
 - Custom AI Model Training & Fine-Tuning: fine-tuning (LoRA or full) of language models on the client's own data for proprietary, Big Tech-independent models deployed on-premise or in private cloud. Includes technical team training.
 
+## Service pages
+
+- [AI Review & Assessment](https://dheiverphd.com/ai-review.html) · [Auditoria de IA (PT)](https://dheiverphd.com/ai-review-pt.html)
+- [Custom AI Model Fine-Tuning](https://dheiverphd.com/fine-tuning.html) · [Fine-tuning de modelos (PT)](https://dheiverphd.com/fine-tuning-pt.html)
+- [Executive AI Training](https://dheiverphd.com/executive-training.html) · [Treinamento executivo em IA (PT)](https://dheiverphd.com/treinamento-executivo-pt.html)
+
+## Products built (computer vision for healthcare)
+
+- Surgical Instrument Detection: real-time segmentation tracks every instrument on the surgical tray, reducing the risk of retained items.
+- Patient Fall & Posture Monitoring: pose-estimation model flags falls or unsafe movement around the clock.
+- Dental X-Ray Analysis: tooth-by-tooth segmentation on panoramic X-rays for diagnosis and treatment planning.
+- Skin Condition Detection: dermatology model identifies conditions like vitiligo from a photo, with a confidence score for triage.
+- Blood Cell Counting: microscopy analysis detects and counts white blood cells automatically.
+- Brain Tumor Detection: object detection on brain MRI and CT slices localizes suspected tumors for radiologist review.
+- Pharmaceutical Pill Inspection: real-time detection counts and inspects pills for pharmaceutical quality control.
+- Colonoscopy Polyp Detection: endoscopy video analysis flags polyps to help reduce missed lesions.
+
+## Publications (open preprints on model merging and small language models)
+
+- [All publications](https://dheiverphd.com/publications/)
+- [Validation-Selected Linear Interpolation Between Qwen2.5-0.5B Base and Instruct: Does It Beat Both Parents on ARC, HellaSwag and WinoGrande?](https://dheiverphd.com/publications/01-lerp-qwen/)
+- [SLERP versus LERP for Merging Qwen2.5-0.5B Base and Instruct: A Paired Comparison on ARC, HellaSwag, and WinoGrande](https://dheiverphd.com/publications/02-slerp-vs-lerp/)
+- [Extrapolating the Instruct Task Vector of Qwen2.5-0.5B: Scaling λ Beyond 1 Under Validation-Selected Coefficients on ARC, HellaSwag, and WinoGrande](https://dheiverphd.com/publications/03-task-arithmetic-extrapolation/)
+- [Merging Qwen2.5-0.5B-Instruct with Qwen2.5-Coder-0.5B-Instruct: Weighted Sums, TIES and DARE Fall Below Both Parents, and the Coder Task Vector Is 13 Times Larger](https://dheiverphd.com/publications/04-three-model-merge/)
+- [Layer-Group Coefficient Search for Qwen2.5-0.5B Merging: A Null Test of Layer-Group Search](https://dheiverphd.com/publications/05-layerwise-merge-winners-curse/)
+- [Replicating Validation-Selected Weight Interpolation on SmolLM2-360M Base and Instruct: ARC, HellaSwag and WinoGrande](https://dheiverphd.com/publications/06-lerp-smollm2/)
+- [Averaging the Last Checkpoints of Pythia-160M: No Difference Larger Than 0.008 Nats From the Best Single Checkpoint, WikiText-2 NLL in fp32](https://dheiverphd.com/publications/07-checkpoint-averaging-pythia/)
+- [Winner's Curse in Validation-Selected Model Merges: A Resampling Study on the Qwen2.5-0.5B Interpolation Grid (ARC, HellaSwag, WinoGrande)](https://dheiverphd.com/publications/08-winners-curse-merge-selection/)
+- [How Many Validation Items Does Merge-Coefficient Selection Need? Selection Regret on Qwen2.5-0.5B Interpolations (ARC, HellaSwag, WinoGrande)](https://dheiverphd.com/publications/09-validation-size-selection-regret/)
+- [The Language-Modeling Cost Along the Base-to-Instruct Weight Interpolation Path of Qwen2.5-0.5B: WikiText-2 NLL versus ARC, HellaSwag and WinoGrande](https://dheiverphd.com/publications/10-accuracy-perplexity-frontier/)
+
 ## Contact
 
 - Email: dheiver.santos@mangaba.ia.br
@@ -22,3 +53,4 @@
 - Medium: https://medium.com/@dheiver.santos_10420
 - Instagram: https://www.instagram.com/santos.dheiver/
 - YouTube: https://www.youtube.com/@dheiver
+- Hugging Face (Mangaba AI): https://huggingface.co/mangaba-ai
