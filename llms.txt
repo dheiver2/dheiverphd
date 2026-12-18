@@ -43,7 +43,7 @@
 
 - Email: dheiver.santos@mangaba.ia.br
 - WhatsApp: +55 51 98988-9898
-- Website: https://dheiverphd.com (English), https://dheiverphd.com/pt.html (Português), https://dheiverphd.com/es.html (Español)
+- Website: https://dheiverphd.com (Português, padrão), https://dheiverphd.com/en.html (English), https://dheiverphd.com/es.html (Español)
 
 ## Profiles
 
