@@ -3,17 +3,17 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://dheiverphd.com/</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/"/>
     <changefreq>monthly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://dheiverphd.com/pt.html</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
+    <loc>https://dheiverphd.com/en.html</loc><lastmod>2026-12-02</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/"/>
     <changefreq>monthly</changefreq>
@@ -21,8 +21,8 @@
   </url>
   <url>
     <loc>https://dheiverphd.com/es.html</loc><lastmod>2026-12-02</lastmod>
-    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/"/>
-    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/pt.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://dheiverphd.com/en.html"/>
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://dheiverphd.com/"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://dheiverphd.com/es.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://dheiverphd.com/"/>
     <changefreq>monthly</changefreq>
